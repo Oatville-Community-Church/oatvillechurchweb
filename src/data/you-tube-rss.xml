@@ -11,6 +11,29 @@
  </author>
  <published>2023-10-09T15:10:14+00:00</published>
  <entry>
+  <id>yt:video:nbG4fjqQrXI</id>
+  <yt:videoId>nbG4fjqQrXI</yt:videoId>
+  <yt:channelId>UCLiIrzYVgwFD0rIEYQoGC5A</yt:channelId>
+  <title>“It’s Not Over!”</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=nbG4fjqQrXI"/>
+  <author>
+   <name>Oatville Community Church</name>
+   <uri>https://www.youtube.com/channel/UCLiIrzYVgwFD0rIEYQoGC5A</uri>
+  </author>
+  <published>2026-11-29T15:54:43+00:00</published>
+  <updated>2026-11-29T15:54:45+00:00</updated>
+  <media:group>
+   <media:title>“It’s Not Over!”</media:title>
+   <media:content url="https://www.youtube.com/v/nbG4fjqQrXI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/nbG4fjqQrXI/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="0" average="0.00" min="1" max="5"/>
+    <media:statistics views="0"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
   <id>yt:video:U5c1xZeJoCI</id>
   <yt:videoId>U5c1xZeJoCI</yt:videoId>
   <yt:channelId>UCLiIrzYVgwFD0rIEYQoGC5A</yt:channelId>
@@ -29,7 +52,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="1" average="5.00" min="1" max="5"/>
-    <media:statistics views="11"/>
+    <media:statistics views="19"/>
    </media:community>
   </media:group>
  </entry>
@@ -52,7 +75,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="0" average="0.00" min="1" max="5"/>
-    <media:statistics views="9"/>
+    <media:statistics views="10"/>
    </media:community>
   </media:group>
  </entry>
@@ -136,7 +159,7 @@
    <uri>https://www.youtube.com/channel/UCLiIrzYVgwFD0rIEYQoGC5A</uri>
   </author>
   <published>2026-10-26T05:10:14+00:00</published>
-  <updated>2026-10-26T05:18:04+00:00</updated>
+  <updated>2026-11-25T23:45:03+00:00</updated>
   <media:group>
    <media:title>“What Will It Take?”</media:title>
    <media:content url="https://www.youtube.com/v/AbzjHg9suXQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -159,7 +182,7 @@
    <uri>https://www.youtube.com/channel/UCLiIrzYVgwFD0rIEYQoGC5A</uri>
   </author>
   <published>2026-10-19T05:49:41+00:00</published>
-  <updated>2026-11-12T06:43:29+00:00</updated>
+  <updated>2026-11-25T00:11:39+00:00</updated>
   <media:group>
    <media:title>“Come Alive”</media:title>
    <media:content url="https://www.youtube.com/v/fM7gYNuo9zo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -182,7 +205,7 @@
    <uri>https://www.youtube.com/channel/UCLiIrzYVgwFD0rIEYQoGC5A</uri>
   </author>
   <published>2026-10-15T16:26:01+00:00</published>
-  <updated>2026-11-15T17:39:56+00:00</updated>
+  <updated>2026-11-29T15:41:31+00:00</updated>
   <media:group>
    <media:title>God uses broken people. October 11, 2026</media:title>
    <media:content url="https://www.youtube.com/v/XhQ4ayANf38?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -228,7 +251,7 @@
    <uri>https://www.youtube.com/channel/UCLiIrzYVgwFD0rIEYQoGC5A</uri>
   </author>
   <published>2026-09-28T05:36:30+00:00</published>
-  <updated>2026-10-28T16:33:01+00:00</updated>
+  <updated>2026-11-25T05:20:09+00:00</updated>
   <media:group>
    <media:title>What Shall We Wear? Part 6</media:title>
    <media:content url="https://www.youtube.com/v/gIEq-UbHFao?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -329,29 +352,6 @@
    <media:community>
     <media:starRating count="2" average="5.00" min="1" max="5"/>
     <media:statistics views="13"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:bhYGUPqWaxw</id>
-  <yt:videoId>bhYGUPqWaxw</yt:videoId>
-  <yt:channelId>UCLiIrzYVgwFD0rIEYQoGC5A</yt:channelId>
-  <title>“What Shall We Wear”</title>
-  <link rel="alternate" href="https://www.youtube.com/watch?v=bhYGUPqWaxw"/>
-  <author>
-   <name>Oatville Community Church</name>
-   <uri>https://www.youtube.com/channel/UCLiIrzYVgwFD0rIEYQoGC5A</uri>
-  </author>
-  <published>2026-08-24T05:41:19+00:00</published>
-  <updated>2026-10-23T03:34:21+00:00</updated>
-  <media:group>
-   <media:title>“What Shall We Wear”</media:title>
-   <media:content url="https://www.youtube.com/v/bhYGUPqWaxw?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i3.ytimg.com/vi/bhYGUPqWaxw/hqdefault.jpg" width="480" height="360"/>
-   <media:description></media:description>
-   <media:community>
-    <media:starRating count="0" average="0.00" min="1" max="5"/>
-    <media:statistics views="6"/>
    </media:community>
   </media:group>
  </entry>

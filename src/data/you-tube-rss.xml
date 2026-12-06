@@ -11,25 +11,48 @@
  </author>
  <published>2023-10-09T15:10:14+00:00</published>
  <entry>
+  <id>yt:video:NhyGNVZmAfI</id>
+  <yt:videoId>NhyGNVZmAfI</yt:videoId>
+  <yt:channelId>UCLiIrzYVgwFD0rIEYQoGC5A</yt:channelId>
+  <title>First, there was John.</title>
+  <link rel="alternate" href="https://www.youtube.com/watch?v=NhyGNVZmAfI"/>
+  <author>
+   <name>Oatville Community Church</name>
+   <uri>https://www.youtube.com/channel/UCLiIrzYVgwFD0rIEYQoGC5A</uri>
+  </author>
+  <published>2026-12-06T20:50:36+00:00</published>
+  <updated>2026-12-06T21:43:49+00:00</updated>
+  <media:group>
+   <media:title>First, there was John.</media:title>
+   <media:content url="https://www.youtube.com/v/NhyGNVZmAfI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
+   <media:thumbnail url="https://i3.ytimg.com/vi/NhyGNVZmAfI/hqdefault.jpg" width="480" height="360"/>
+   <media:description></media:description>
+   <media:community>
+    <media:starRating count="1" average="5.00" min="1" max="5"/>
+    <media:statistics views="4"/>
+   </media:community>
+  </media:group>
+ </entry>
+ <entry>
   <id>yt:video:nbG4fjqQrXI</id>
   <yt:videoId>nbG4fjqQrXI</yt:videoId>
   <yt:channelId>UCLiIrzYVgwFD0rIEYQoGC5A</yt:channelId>
-  <title>“It’s Not Over!”</title>
+  <title>“First, There Was John”</title>
   <link rel="alternate" href="https://www.youtube.com/watch?v=nbG4fjqQrXI"/>
   <author>
    <name>Oatville Community Church</name>
    <uri>https://www.youtube.com/channel/UCLiIrzYVgwFD0rIEYQoGC5A</uri>
   </author>
   <published>2026-11-29T15:54:43+00:00</published>
-  <updated>2026-11-29T15:54:45+00:00</updated>
+  <updated>2026-12-06T22:58:21+00:00</updated>
   <media:group>
-   <media:title>“It’s Not Over!”</media:title>
+   <media:title>“First, There Was John”</media:title>
    <media:content url="https://www.youtube.com/v/nbG4fjqQrXI?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
    <media:thumbnail url="https://i3.ytimg.com/vi/nbG4fjqQrXI/hqdefault.jpg" width="480" height="360"/>
    <media:description></media:description>
    <media:community>
     <media:starRating count="0" average="0.00" min="1" max="5"/>
-    <media:statistics views="0"/>
+    <media:statistics views="12"/>
    </media:community>
   </media:group>
  </entry>
@@ -52,7 +75,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="1" average="5.00" min="1" max="5"/>
-    <media:statistics views="19"/>
+    <media:statistics views="22"/>
    </media:community>
   </media:group>
  </entry>
@@ -67,7 +90,7 @@
    <uri>https://www.youtube.com/channel/UCLiIrzYVgwFD0rIEYQoGC5A</uri>
   </author>
   <published>2026-11-16T06:28:12+00:00</published>
-  <updated>2026-11-16T17:53:04+00:00</updated>
+  <updated>2026-12-01T05:02:25+00:00</updated>
   <media:group>
    <media:title>“The Remnant”</media:title>
    <media:content url="https://www.youtube.com/v/hTcZjY9jjb8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -75,7 +98,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="0" average="0.00" min="1" max="5"/>
-    <media:statistics views="10"/>
+    <media:statistics views="11"/>
    </media:community>
   </media:group>
  </entry>
@@ -90,7 +113,7 @@
    <uri>https://www.youtube.com/channel/UCLiIrzYVgwFD0rIEYQoGC5A</uri>
   </author>
   <published>2026-11-09T06:24:06+00:00</published>
-  <updated>2026-11-09T19:53:50+00:00</updated>
+  <updated>2026-12-02T16:34:34+00:00</updated>
   <media:group>
    <media:title>“Shine Jesus Shine”</media:title>
    <media:content url="https://www.youtube.com/v/x6Yuubi6H-Q?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -136,7 +159,7 @@
    <uri>https://www.youtube.com/channel/UCLiIrzYVgwFD0rIEYQoGC5A</uri>
   </author>
   <published>2026-11-02T06:55:22+00:00</published>
-  <updated>2026-11-03T21:18:31+00:00</updated>
+  <updated>2026-12-02T16:35:42+00:00</updated>
   <media:group>
    <media:title>“The False, The Fake, and The Deceptive</media:title>
    <media:content url="https://www.youtube.com/v/8N_mbwuU-CQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -144,7 +167,7 @@
    <media:description></media:description>
    <media:community>
     <media:starRating count="0" average="0.00" min="1" max="5"/>
-    <media:statistics views="11"/>
+    <media:statistics views="12"/>
    </media:community>
   </media:group>
  </entry>
@@ -159,7 +182,7 @@
    <uri>https://www.youtube.com/channel/UCLiIrzYVgwFD0rIEYQoGC5A</uri>
   </author>
   <published>2026-10-26T05:10:14+00:00</published>
-  <updated>2026-11-25T23:45:03+00:00</updated>
+  <updated>2026-12-04T19:53:11+00:00</updated>
   <media:group>
    <media:title>“What Will It Take?”</media:title>
    <media:content url="https://www.youtube.com/v/AbzjHg9suXQ?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -182,7 +205,7 @@
    <uri>https://www.youtube.com/channel/UCLiIrzYVgwFD0rIEYQoGC5A</uri>
   </author>
   <published>2026-10-19T05:49:41+00:00</published>
-  <updated>2026-11-25T00:11:39+00:00</updated>
+  <updated>2026-12-03T18:12:03+00:00</updated>
   <media:group>
    <media:title>“Come Alive”</media:title>
    <media:content url="https://www.youtube.com/v/fM7gYNuo9zo?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -205,7 +228,7 @@
    <uri>https://www.youtube.com/channel/UCLiIrzYVgwFD0rIEYQoGC5A</uri>
   </author>
   <published>2026-10-15T16:26:01+00:00</published>
-  <updated>2026-11-29T15:41:31+00:00</updated>
+  <updated>2026-11-30T21:15:12+00:00</updated>
   <media:group>
    <media:title>God uses broken people. October 11, 2026</media:title>
    <media:content url="https://www.youtube.com/v/XhQ4ayANf38?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -228,7 +251,7 @@
    <uri>https://www.youtube.com/channel/UCLiIrzYVgwFD0rIEYQoGC5A</uri>
   </author>
   <published>2026-10-05T05:24:40+00:00</published>
-  <updated>2026-11-04T13:51:36+00:00</updated>
+  <updated>2026-11-30T20:44:55+00:00</updated>
   <media:group>
    <media:title>What shall we wear? Part 7</media:title>
    <media:content url="https://www.youtube.com/v/0H_ce69tRK8?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -251,7 +274,7 @@
    <uri>https://www.youtube.com/channel/UCLiIrzYVgwFD0rIEYQoGC5A</uri>
   </author>
   <published>2026-09-28T05:36:30+00:00</published>
-  <updated>2026-11-25T05:20:09+00:00</updated>
+  <updated>2026-12-01T22:36:48+00:00</updated>
   <media:group>
    <media:title>What Shall We Wear? Part 6</media:title>
    <media:content url="https://www.youtube.com/v/gIEq-UbHFao?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -274,7 +297,7 @@
    <uri>https://www.youtube.com/channel/UCLiIrzYVgwFD0rIEYQoGC5A</uri>
   </author>
   <published>2026-09-20T17:30:54+00:00</published>
-  <updated>2026-11-04T09:15:23+00:00</updated>
+  <updated>2026-12-06T00:37:28+00:00</updated>
   <media:group>
    <media:title>What Shall We Wear Part 5</media:title>
    <media:content url="https://www.youtube.com/v/q1dy0SXkg5M?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -297,7 +320,7 @@
    <uri>https://www.youtube.com/channel/UCLiIrzYVgwFD0rIEYQoGC5A</uri>
   </author>
   <published>2026-09-14T05:15:05+00:00</published>
-  <updated>2026-10-15T04:59:12+00:00</updated>
+  <updated>2026-12-01T16:56:40+00:00</updated>
   <media:group>
    <media:title>“What Shall We Wear Part 4”</media:title>
    <media:content url="https://www.youtube.com/v/4ItPo2stnY4?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -320,7 +343,7 @@
    <uri>https://www.youtube.com/channel/UCLiIrzYVgwFD0rIEYQoGC5A</uri>
   </author>
   <published>2026-09-07T05:23:21+00:00</published>
-  <updated>2026-10-31T21:18:47+00:00</updated>
+  <updated>2026-12-01T16:58:48+00:00</updated>
   <media:group>
    <media:title>“What Shall We Wear? Part 3”</media:title>
    <media:content url="https://www.youtube.com/v/F0tNR547rIg?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
@@ -329,29 +352,6 @@
    <media:community>
     <media:starRating count="0" average="0.00" min="1" max="5"/>
     <media:statistics views="7"/>
-   </media:community>
-  </media:group>
- </entry>
- <entry>
-  <id>yt:video:PbWogyoGLHM</id>
-  <yt:videoId>PbWogyoGLHM</yt:videoId>
-  <yt:channelId>UCLiIrzYVgwFD0rIEYQoGC5A</yt:channelId>
-  <title>What Shal l we wear</title>
-  <link rel="alternate" href="https://www.youtube.com/watch?v=PbWogyoGLHM"/>
-  <author>
-   <name>Oatville Community Church</name>
-   <uri>https://www.youtube.com/channel/UCLiIrzYVgwFD0rIEYQoGC5A</uri>
-  </author>
-  <published>2026-08-31T05:19:18+00:00</published>
-  <updated>2026-11-22T20:20:35+00:00</updated>
-  <media:group>
-   <media:title>What Shal l we wear</media:title>
-   <media:content url="https://www.youtube.com/v/PbWogyoGLHM?version=3" type="application/x-shockwave-flash" width="640" height="390"/>
-   <media:thumbnail url="https://i1.ytimg.com/vi/PbWogyoGLHM/hqdefault.jpg" width="480" height="360"/>
-   <media:description>What Shall we wear part 2</media:description>
-   <media:community>
-    <media:starRating count="2" average="5.00" min="1" max="5"/>
-    <media:statistics views="13"/>
    </media:community>
   </media:group>
  </entry>

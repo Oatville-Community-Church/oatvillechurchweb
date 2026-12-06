@@ -1,11 +1,11 @@
 {
   "latestVideo": {
-    "id": "nbG4fjqQrXI",
-    "title": "“It’s Not Over!”",
+    "id": "NhyGNVZmAfI",
+    "title": "First, there was John.",
     "description": "Watch the latest message from Oatville Community Church on YouTube.",
-    "thumbnail": "https://i.ytimg.com/vi/nbG4fjqQrXI/hqdefault.jpg",
-    "publishedAt": "2026-11-29T15:54:43+00:00",
-    "fetchedAt": "2026-11-29T19:54:50.035Z"
+    "thumbnail": "https://i.ytimg.com/vi/NhyGNVZmAfI/hqdefault.jpg",
+    "publishedAt": "2026-12-06T20:50:36+00:00",
+    "fetchedAt": "2026-12-06T23:54:17.981Z"
   },
   "latestStream": {
     "id": "PLcRg-usMdk",
@@ -18,6 +18,6 @@
   "you-tube": {
     "friendly-url": "https://www.youtube.com/@OatvilleCommunityChurch",
     "channel-id": "UCLiIrzYVgwFD0rIEYQoGC5A",
-    "rssFetchedAt": "2026-11-29T19:54:50.035Z"
+    "rssFetchedAt": "2026-12-06T23:54:17.981Z"
   }
 }

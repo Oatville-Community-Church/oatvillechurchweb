@@ -1,11 +1,11 @@
 {
   "latestVideo": {
-    "id": "NhyGNVZmAfI",
-    "title": "First, there was John.",
+    "id": "nbG4fjqQrXI",
+    "title": "“First, There Was John”",
     "description": "Watch the latest message from Oatville Community Church on YouTube.",
-    "thumbnail": "https://i.ytimg.com/vi/NhyGNVZmAfI/hqdefault.jpg",
-    "publishedAt": "2026-12-06T20:50:36+00:00",
-    "fetchedAt": "2026-12-06T23:54:17.981Z"
+    "thumbnail": "https://i.ytimg.com/vi/nbG4fjqQrXI/hqdefault.jpg",
+    "publishedAt": "2026-12-07T04:50:32+00:00",
+    "fetchedAt": "2026-12-07T06:11:24.632Z"
   },
   "latestStream": {
     "id": "PLcRg-usMdk",
@@ -18,6 +18,6 @@
   "you-tube": {
     "friendly-url": "https://www.youtube.com/@OatvilleCommunityChurch",
     "channel-id": "UCLiIrzYVgwFD0rIEYQoGC5A",
-    "rssFetchedAt": "2026-12-06T23:54:17.981Z"
+    "rssFetchedAt": "2026-12-07T06:11:24.632Z"
   }
 }

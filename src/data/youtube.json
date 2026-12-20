@@ -1,11 +1,11 @@
 {
   "latestVideo": {
-    "id": "SNJ9ZtcwcNY",
-    "title": "100 reasons why.",
-    "description": "Watch the latest message from Oatville Community Church on YouTube.",
-    "thumbnail": "https://i.ytimg.com/vi/SNJ9ZtcwcNY/hqdefault.jpg",
-    "publishedAt": "2026-12-13T20:33:28+00:00",
-    "fetchedAt": "2026-12-14T00:30:23.354Z"
+    "id": "UMmy9f1fMSw",
+    "title": "“A hundred reaseons why part 2”",
+    "description": "Sunday Service “A hundred reasons why part 2”",
+    "thumbnail": "https://i.ytimg.com/vi/UMmy9f1fMSw/hqdefault.jpg",
+    "publishedAt": "2026-11-08T15:24:09+00:00",
+    "fetchedAt": "2026-12-20T16:48:58.276Z"
   },
   "latestStream": {
     "id": "PLcRg-usMdk",
@@ -18,6 +18,6 @@
   "you-tube": {
     "friendly-url": "https://www.youtube.com/@OatvilleCommunityChurch",
     "channel-id": "UCLiIrzYVgwFD0rIEYQoGC5A",
-    "rssFetchedAt": "2026-12-14T00:30:23.354Z"
+    "rssFetchedAt": "2026-12-20T16:48:58.276Z"
   }
 }
